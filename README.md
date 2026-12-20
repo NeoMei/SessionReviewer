@@ -151,4 +151,4 @@ SessionReviewer keeps raw session logs local, stores bounded redacted observatio
 
 ## License
 
-Apache License 2.0. Copyright 2026 NeoMei and QUUKK.
+Apache-2.0 + NO CLAUDE License (APACHE2NC-1.0). Copyright 2026 NeoMei and QUUKK. See [LICENSE](LICENSE).
